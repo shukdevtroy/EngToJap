@@ -20,7 +20,7 @@ def translate_to_japanese(api_key, text):
     try:
         # Call the OpenAI API to get the translation
         response = openai.Completion.create(
-            engine="text-davinci-003",  # Use gpt-3.5-turbo or other models if available
+            engine="gpt-3.5-turbo",  # Use gpt-3.5-turbo or other models if available
             prompt=prompt,
             max_tokens=150,  # Adjust token limit for longer outputs
             temperature=0.5
